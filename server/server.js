@@ -6,7 +6,7 @@ const multer = require("multer");
 const fs = require("fs");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
-const analyzeCode = require("./codeAnalyzer");
+const analyzeCode = require("./codeanalyzer");
 const aiReview=require("./aiReview");
 const app = express();
 

@@ -18,7 +18,7 @@ function Signup() {
     try{
 
       const response = await axios.post(
-        "http://localhost:5000/signup",
+        "http://https://ai-code-review-assistant-4e1y.onrender.com/signup",
         {
           name,
           email,

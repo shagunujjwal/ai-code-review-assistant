@@ -18,7 +18,7 @@ function Dashboard() {
 
   useEffect(() => {
 
-    fetch("http://localhost:5000/stats")
+    fetch("http://https://ai-code-review-assistant-4e1y.onrender.com/stats")
       .then((res)=>res.json())
       .then((data)=>setStats(data))
       .catch((error)=>console.log(error));
