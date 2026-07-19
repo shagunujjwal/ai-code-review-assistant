@@ -24,7 +24,7 @@ function PasteCode() {
     try{
 
       const response = await axios.post(
-        "http://https://ai-code-review-assistant-4e1y.onrender.com/review",
+        "https://ai-code-review-assistant-4e1y.onrender.com/review",
         {
           code
         }

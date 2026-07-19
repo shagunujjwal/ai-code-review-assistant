@@ -11,7 +11,7 @@ function ReviewHistory() {
 
   useEffect(() => {
 
-    fetch("http://https://ai-code-review-assistant-4e1y.onrender.com/history")
+    fetch("https://ai-code-review-assistant-4e1y.onrender.com/history")
       .then((res) => res.json())
       .then((data) => {
 

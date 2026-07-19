@@ -31,7 +31,7 @@ function UploadFile() {
 
       const response = await axios.post(
 
-        "http://https://ai-code-review-assistant-4e1y.onrender.com/upload",
+        "https://ai-code-review-assistant-4e1y.onrender.com/upload",
 
         formData
 
